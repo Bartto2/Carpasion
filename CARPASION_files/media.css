@@ -1,0 +1,732 @@
+/* MEDIAQUERIES /////////////////////////////////////////////////////// */
+@media screen and (min-width: 1200px) {
+/*body {background:#0F9;}  verde */
+body {overflow-x: hidden;}
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+@media screen and (max-width: 1199px) {
+/*body {background:#FC3;}  naranja */
+/* ESTRUCTURA --------------------------------------------------------------------------------------------------- */
+body {overflow-x: hidden;}
+.Grid { width:900px;}
+.FullWidth { width:900px;}
+
+/* CABECERA --------------------------------------------------------------------------------------------------- */
+header p { width:30%;}
+header nav { width:70%;}
+header nav li { font-size:1.5em; display:inline; margin:0 5px}
+header .MenuSoporte {margin-bottom: 12px;}
+
+/* FOOTER --------------------------------------------------------------------------------------------------- */
+footer .Grid { padding:28px 20px 20px 50px;}
+footer div.Logo { width:30%;}
+footer nav li { font-size:1.5em; display:inline; margin:0 5px}
+footer .MenuSoporte .Grid { padding:20px 10px; }
+footer .MenuSoporte ul { text-align:right; padding:5px 0; }
+footer .MenuSoporte ul li { display:inline; font-size:1.4em; color:#FFF; font-family:Arial, Helvetica, sans-serif; margin-left:5px;}
+footer .MenuSoporte ul li a { color:#FFF; margin-right:5px; display:inline-block;}
+
+/* CONTENIDO --------------------------------------------------------------------------------------------------- */
+/* HOME */
+.Buscador { width:300px; padding:22px 20px 12px 20px; min-height:100%; min-height:435px;}
+.Buscador h1 { margin-bottom:18px; font-size:1.70em; line-height:1.2em; font-weight:400; text-align:left}
+.Buscador span.ui-selectmenu-button { font-size:13px; line-height:13px; letter-spacing:0.05em;}
+.Buscador p { margin-bottom:0.2em; line-height:1em;}
+.Buscador p .w-50 { float:none; width:100%; margin-bottom:0.4em;}
+.Buscador p .w-50:last-child { margin-bottom:0;}
+.Buscador .Submit { margin-top:1.1em; margin-bottom:0;}
+.Buscador .Submit input { font-size:1em; padding:10px 0;}
+
+.Slider { width:580px; float:left;}
+.Slider .Texto { min-height:82px; padding:12px 20px 15px 20px}
+.GoogleMaps .DatosContacto { width:900px; margin-left:-450px;}
+.GoogleMaps .DatosContacto .Column {width:400px;height:454px;}
+.GoogleMaps .DatosContacto .Column p.Boton i { margin:0 0 0 0}
+
+/* LISTADO */
+#LISTADO .Buscador { padding:22px 20px 30px 20px;}
+#LISTADO .Buscador p { float:left; clear:none; margin:0 10px 20px 10px}
+#LISTADO .Buscador p.w-15 { width:30%;}
+#LISTADO .Buscador p.w-30 { width:30%;}
+#LISTADO .Buscador .Submit {width:30%;}
+
+/* FICHA */
+/* Caracteristicas */
+.Caracteristicas { width:300px; float:left; padding:15px 22px 14px 22px;}
+.Caracteristicas .Breathcrums { margin-bottom:1.2em}
+.Caracteristicas h1 { font-size:2em;margin-bottom:0.5em;}
+.Caracteristicas p { margin-bottom:0.6em}
+.Caracteristicas p.Precio { font-size:4em; margin-bottom:0.1em;}
+.Caracteristicas p.Cuota {font-size:2.2em;margin-bottom:0.9em;}
+.Caracteristicas .Datos { margin-bottom:2.3em;}
+.Caracteristicas .Datos li { font-size:1.4em; margin-bottom:0.5em;}
+.Caracteristicas p.Submit a { font-size:1.4em; line-height:1em; padding:15px 0 13px 0;}
+
+/* Carrusel */
+.Carrusel {width:580px; float:right;}
+#sync2 .item img {
+  width: 100%;
+  display: block;
+  max-height:58px;
+}
+ 
+#sync2 { /*height:62px;*/}
+.owl-controls .owl-prev { width:24px; height:62px; background: url(../img/iconos/ico-prev-carousel.png) 0 center no-repeat; position:absolute; left:0;}
+.owl-controls .owl-next {width:24px; height:62px; background: url(../img/iconos/ico-next-carousel.png) 0 center no-repeat; position:absolute; right:0;}
+
+/* Formulario de solicitud de informacion */
+.FormInfo {width:300px; padding:15px 22px;}
+.FormInfo h3 { font-size:1.8em; color:#bf1e2e; margin-bottom:1em; font-weight:400; padding-left:10px;letter-spacing:0.05em;}
+.FormInfo p { margin-bottom:1.5em}
+.FormInfo p label { display:block; font-size:1.8em; color:#000; font-weight:400; letter-spacing:0.05em; padding-left:10px; margin-bottom:0.3em}
+
+/* Informacion adicional del vehículo */
+.InfoAdicional {width:580px; min-height:100%; padding:0 28px 13px 25px;}
+.InfoAdicional h2 { font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:700; letter-spacing:0.08em; margin-bottom:1em; margin-top:1.5em;}
+
+/* Modulo de Informacion de Contacto Tipo 2*/
+.InfoContacto { position:static;width:300px; float:left;}
+.InfoContacto .DatosContacto .Column { width:300px; padding: 24px 22px;}
+.InfoContacto .DatosContacto .Column p.Boton { padding:10px 12px; font-size:1.4em}
+.InfoContacto .DatosContacto .Column p.Boton a { letter-spacing:0.09em;margin-left:10px}
+.InfoContacto .DatosContacto .Column p.Boton span { margin-right: 0; margin-left:10px}
+.InfoContacto .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0;}
+
+/* Modulo Banners */
+.ModBanners {width:580px; float:right; padding-left:20px;}
+.ModBanners .Column { margin:0 12px; width:160px;}
+
+/* GARANTIA */
+.Garantia .Imagen { width:300px;}
+.Garantia .Texto {width:526px; margin-left:54px;}
+
+/* TASACION */
+.Aside { width:302px; padding-top:30px}
+.Aside .ColBanner { text-align:center; width:226px; margin:0 auto 3em auto;}
+.Aside .ColTexto {width:226px; margin:0 auto; padding: 0 0 30px 30px;}
+.FormTasacion { width:578px; padding:30px 10px 50px 25px;}
+.FormTasacion .Formulario p { margin-right:1.5em;}
+.FormTasacion span.ui-selectmenu-button {height:37px; padding:10px 0 0 0;}
+.FormTasacion .ui-selectmenu-text { font-size:0.778em; padding-left:5px}
+.FormTasacion .ui-selectmenu-button span.ui-icon {right: 4px; top:26px;}
+
+/* FINANCIACION */
+.Financiacion {width:578px; padding:30px 10px 50px 25px; min-height:520px}
+
+
+/* CONTACTO */
+.FormContacto { width:578px; padding:30px 10px 175px 25px;}
+.FormContacto .Formulario p { margin-right:1.5em;}
+.FormContacto span.ui-selectmenu-button {height:37px; padding:10px 0 0 0;}
+.FormContacto .ui-selectmenu-text { font-size:0.778em; padding-left:5px}
+.FormContacto .ui-selectmenu-button span.ui-icon {right: 4px; top:26px;}
+
+/* POPUP */
+#POPUP .InfoReserva { width:50%}
+#POPUP .FormInfo {width:50%}
+
+}
+@media screen and (min-width: 768px) { 
+  .Buscador #DivForm { display: block !important;} 
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+@media screen and (max-width: 900px) and (min-width: 768px) { 
+
+/*body {background:#FF6;}  amarillo */
+/* ESTRUCTURA --------------------------------------------------------------------------------------------------- */
+.Grid { width:768px;}
+.FullWidth { width:768px;}
+
+/* CABECERA --------------------------------------------------------------------------------------------------- */
+header p { width:30%; margin-bottom:1em}
+header nav { width:100%; text-align:center}
+header nav li { font-size:1.8em; display:inline; margin:0 10px}
+header nav li:first-child { margin:0 10px 0 0}
+#Alerta div {width:90%; margin:0 auto;}
+
+
+/* FOOTER --------------------------------------------------------------------------------------------------- */
+footer .Grid { padding:28px 20px 20px 50px;}
+footer div.Logo { width:30%;}
+footer nav li { font-size:1.2em; display:inline; margin:0 5px}
+footer .MenuSoporte .Grid { padding:20px 10px; }
+footer .MenuSoporte ul { text-align:right; padding:5px 0; }
+footer .MenuSoporte ul li { display:inline; font-size:1.2em; color:#FFF; font-family:Arial, Helvetica, sans-serif; margin-left:5px;}
+footer .MenuSoporte ul li a { color:#FFF; margin-right:5px; display:inline-block;}
+
+/* CONTENIDO --------------------------------------------------------------------------------------------------- */
+#STATIC h1 {padding: 28px 0 0 30px;}
+
+/* HOME */
+.Buscador { width:188px; padding:10px 20px 9px 20px; min-height:420px;}
+.Buscador h1 { margin-bottom:12px; font-size:16px; line-height:18px;}
+.Buscador p { margin-bottom:0.2em;}
+.Buscador p .w-50 { float:none; width:100%; margin-bottom:0.4em;}
+.Buscador p .w-50:last-child { margin-bottom:0;}
+.Buscador .Submit { margin-top:0.8em; margin-bottom:0;}
+.Buscador .Submit input { font-size:0.8em; padding:10px 0;}
+.Slider { width:560px; float:left;}
+.Slider .Texto { min-height:82px; padding:12px 20px 15px 20px}
+
+.Mod4Col .Column { width:364px; margin:0 10px;}
+.OfertasHome .Column { min-height:335px; margin-bottom:1.8em;}
+
+.GoogleMaps .DatosContacto { width:768px; margin-left:-384px;}
+.GoogleMaps .DatosContacto .Column {width:300px; height:454px;}
+.GoogleMaps .DatosContacto .Column p img { width:100%;}
+.GoogleMaps .DatosContacto .Column p.Boton  { font-size:1.4em;}
+.GoogleMaps .DatosContacto .Column p.Boton i { margin:0 0 0 0;}
+.GoogleMaps .DatosContacto .Column p.Boton a { letter-spacing:0.06em; margin-right:0;margin-left:7px;}
+.GoogleMaps .DatosContacto .Column p.Boton span { margin-left:7px;}
+
+/* FICHA */
+/* Caracteristicas */
+.Caracteristicas { width:188px; float:left; padding:15px 15px 10px 15px;}
+.Caracteristicas .Breathcrums { margin-bottom:1.2em}
+.Caracteristicas .Breathcrums li { font-size:1.2em; background-position:0 4px; padding-left:8px; margin-right:3px;}
+.Caracteristicas h1 { font-size:1.6em;margin-bottom:0.5em; line-height:1.250em;}
+.Caracteristicas p { margin-bottom:0.6em}
+.Caracteristicas p.Precio { font-size:4em; margin-bottom:0.1em;}
+.Caracteristicas p.Cuota {font-size:2.2em;margin-bottom:0.9em;}
+.Caracteristicas .Datos { margin-bottom:2em;}
+.Caracteristicas .Datos li { font-size:1.4em; margin-bottom:0.5em;}
+.Caracteristicas p.Submit a { font-size:1.2em; line-height:1em; padding:15px 0 13px 0;}
+
+/* Carrusel */
+.Carrusel {width:560px; float:right;}
+#sync2 { /*height:60px;*/}
+.owl-controls .owl-prev { width:24px; height:60px; background: url(../img/iconos/ico-prev-carousel.png) 0 center no-repeat; position:absolute; left:0;}
+.owl-controls .owl-next {width:24px; height:60px; background: url(../img/iconos/ico-next-carousel.png) 0 center no-repeat; position:absolute; right:0;}
+
+/* Formulario de solicitud de informacion */
+.FormInfo {width:188px; padding:15px 15px;}
+.FormInfo h3 { font-size:1.5em; color:#bf1e2e; margin-bottom:1em; font-weight:400; padding-left:10px;letter-spacing:0.05em;}
+.FormInfo p { margin-bottom:1.2em}
+.FormInfo p label { display:block; font-size:1.5em; color:#000; font-weight:400; letter-spacing:0.05em; padding-left:10px; margin-bottom:0.3em}
+.FormInfo p input.TXT { font-size:1.3em;}
+.FormInfo p textarea.TXT { font-size:1.3em;}
+::-webkit-input-placeholder {color:#FFF;}
+:-moz-placeholder {color:#FFF;opacity:1;}
+::-moz-placeholder {color:#FFF;opacity:1;}
+:-ms-input-placeholder {color:#FFF;}
+.FormInfo p.Legal label { display:inline; font-size:1.3em; line-height:1.250em; color:#666; font-weight:300; padding-left:5px}
+.FormInfo p.Submit input { font-size:1.3em; line-height:1em; color:#FFF; width:100%; padding:18px 0 16px 0; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+/* Informacion adicional del vehículo */
+.InfoAdicional {width:560px; min-height:100%; padding:0 28px 13px 25px;}
+.InfoAdicional h2 { font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:700; letter-spacing:0.08em; margin-bottom:1em; margin-top:1.5em;}
+
+/* Modulo de Informacion de Contacto Tipo 2*/
+.InfoContacto { position:static;width:188px; float:left;}
+.InfoContacto .DatosContacto .Column { width:188px; padding: 24px 15px;}
+.InfoContacto .DatosContacto .Column li { line-height:1.3em; margin-bottom:0.5em;}
+.InfoContacto .DatosContacto .Column p.Boton { padding:10px 5px; font-size:1em}
+.InfoContacto .DatosContacto .Column p.Boton a { letter-spacing:0; margin-left:5px;}
+.InfoContacto .DatosContacto .Column p.Boton span { margin-left:5px;}
+.InfoContacto .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0; width:18px; height:17px}
+
+/* Modulo Banners */
+.ModBanners {width:560px; float:right; padding-left:20px;}
+.ModBanners .Column { margin:0 8px; width:160px;}
+
+/* GARANTIA */
+.Garantia .Imagen { width:250px;}
+.Garantia .Texto {width:478px; margin-left:20px; padding-top:27px;}
+
+/* TASACION */
+.Aside { width:100%; padding-top:30px}
+.Aside.Single { width:100%; padding-top:0}
+.Aside .ColBanner { display:none;}
+.Aside .ColTexto {width:100%; margin:0 auto; padding: 0 30px 20px 30px;}
+.FormTasacion { width:100%; padding:30px 20px 50px 30px;}
+.FormTasacion .Formulario { }
+.FormTasacion .Formulario p { margin-right:1.9em;}
+.FormTasacion .Formulario p.w-45 {}
+.FormTasacion .Formulario p.w-20 {}
+.FormTasacion span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormTasacion .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormTasacion .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+
+/* FINANCIACION */
+.Financiacion {width:100%; padding:30px 20px 50px 30px; min-height:100%}
+
+/* CONTACTO */
+.FormContacto { width:100%; padding:30px 20px 50px 30px;}
+.FormContacto .Formulario { }
+.FormContacto .Formulario p { margin-right:1.9em;}
+.FormContacto .Formulario p.w-45 {}
+.FormContacto .Formulario p.w-20 {}
+.FormContacto span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormContacto .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormContacto .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+
+/*
+.InfoContacto.Tipo2 { width:100%;}
+.InfoContacto.Tipo2 .DatosContacto .Column {  width:100%;}
+*/
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+@media screen and (min-width: 480px) and (max-width: 767px) { 
+
+/* body {background:#039;}  azul */
+/* ESTRUCTURA --------------------------------------------------------------------------------------------------- */
+body { width:99%;padding:0 0; margin:0 auto; overflow-x: hidden;}
+.Grid { width:100%;padding:0 0; overflow:hidden;}
+.FullWidth { width:100%; padding:0 0; overflow:hidden;}
+
+/* CABECERA --------------------------------------------------------------------------------------------------- */
+#menu { display:none; }
+.slicknav_menu { display:block; }
+
+header { height:auto;}
+header .Grid { padding:10px;}
+header p { width:40%; text-align:center; float:none; margin:0 auto;}
+header nav { width:0;}
+header nav li { font-size:1.5em; display:inline; margin:0 5px}
+header .MenuSoporte {margin-bottom: 16px; width:100%; float:none; text-align:center}
+header .MenuSoporte li {float:none; display:inline-block;}
+#menu { display:none; }
+.slicknav_menu { display:block; }
+
+header .MenuSoporte {padding-bottom:30px; position:relative; margin-bottom:0;}
+header .MenuSoporte li.Tel { overflow:hidden; cursor:pointer; height:100%; overflow:visible; position:static;}
+header .MenuSoporte li.Tel span {float:none; text-align:center; display:block; width:250px; margin:0 0 0 0; position:absolute; bottom:0; left:50%; margin-left:-125px;}
+#Alerta div {width:90%; margin:0 auto;}
+
+
+/* FOOTER --------------------------------------------------------------------------------------------------- */
+footer .Grid { width:100%; padding:28px 10px 20px 10px;}
+footer div.Logo { width:50%;}
+footer nav { width:100%; text-align:left;  clear:both;}
+footer nav li { font-size:1.2em; display:inline; margin:0 3px;}
+footer .MenuSoporte .Grid { padding:20px 10px; }
+footer .MenuSoporte ul { text-align:left; padding:5px 0;width:100%;}
+footer .MenuSoporte ul li { display:inline; font-size:1.2em; color:#FFF; font-family:Arial, Helvetica, sans-serif; margin-left:5px;}
+footer .MenuSoporte ul li a { color:#FFF; margin-right:5px; display:inline-block;}
+
+/* CONTENIDO --------------------------------------------------------------------------------------------------- */
+/* HOME */
+.Buscador { width:100%; padding:10px 20px 12px 20px; min-height:100%;}
+.Buscador h1 { margin-bottom:20px; font-size:1.8em; line-height:1.2em; font-weight:400; text-align:left; float:left; margin:8px 0 0 0;clear:none; width:90%; position:relative}
+.Buscador .Icon { display:block; float:right; width:35px; height:35px; margin:0 0 0 0; clear:none;}
+.Buscador .Icon img { display:block; width:100%}
+.Buscador #DivForm { display:none; padding-top:10px; height:100%; overflow:hidden; clear:both}
+.Buscador span.ui-selectmenu-button { font-size:0.8em; letter-spacing:0.05em;}
+.Buscador p { margin-bottom:0.4em;}
+.Buscador p .w-50 { float:none; width:100%; margin-bottom:0.4em;}
+.Buscador p .w-50:last-child { margin-bottom:0;}
+.Buscador .Submit { margin-top:1.2em; margin-bottom:0;}
+.Buscador .Submit input { font-size:1em; padding:10px 0;}
+
+
+
+.Slider { width:100%; float:left; height:100%;}
+.Slider .Texto { min-height:inherit; overflow:hidden; padding:12px 10px 10px 10px;}
+.Slider .Texto .Modelo { width:70%;}
+.Slider .Texto .Modelo h2 {font-size:1.5em; line-height:1em; margin-bottom: 0.278em;}
+.Slider .Texto .Modelo p {font-size: 1.1em;}
+.Slider .Texto .Precio { width:30%;}
+.Slider .Texto .Precio h3 {font-size:2em; line-height: 1em; margin-bottom: 0.167em;}
+
+.Mod4Col .Column { width:100%; margin:0 0;}
+.OfertasHome { margin-top:1em;}
+.OfertasHome .Column { background-color:#e7e2e1; min-height:100%; height:100%; overflow:hidden; margin-bottom:1em; width:100%;}
+.OfertasHome .Column img {float:left;}
+.OfertasHome .Column > span { height:100%; display:block; background-color:transparent;max-width:32%; float:left;}
+.OfertasHome .Column .Texto {padding:14px; height:100%; overflow:hidden;}
+.OfertasHome .Column .Texto h3 { min-height:100%; color:#bf1e2e; font-size:1.8em; line-height:1em; margin-bottom:0.3em;}
+.OfertasHome .Column .Texto h3 br { display:none;}
+.OfertasHome .Column .Texto ul { float:none; width:100%; font-size:1.4em; color:#000; line-height:1.250em;min-height:100%;}
+.OfertasHome .Column .Texto ul li { display:inline;}
+.OfertasHome .Column .Texto p.Precio { float:none; width:100%; height:100%; overflow:hidden; text-align:left; font-size:2.4em; line-height:1.125em; min-height:100%; padding-top:14px;}
+.OfertasHome .Column .Texto p.Precio strong { display:block; color:#bf1e2e; font-weight:700; float:left;}
+.OfertasHome .Column .Texto p.Precio span { font-size:0.750em;float:right; line-height:1.7em;}
+
+.GoogleMaps { position:relative; width:100%;}
+.GoogleMaps #googleMap {height:200px;}
+.GoogleMaps .DatosContacto { width:100%; position: static; left:0; float:none; margin:0 auto; height:1px; overflow:visible; padding:0 10px}
+.GoogleMaps .DatosContacto .Column {padding: 20px 20px 0 20px; width:100%; height:auto;}
+.GoogleMaps .DatosContacto .Column h4 { font-size:2.4em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.GoogleMaps .DatosContacto .Column li { font-size:1.4em;line-height:1.4em; margin-bottom:0.8em; letter-spacing:0.1em;}
+.GoogleMaps .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.GoogleMaps .DatosContacto .Column p img { width:100%;}
+.GoogleMaps .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden}
+.GoogleMaps .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 14px}
+.GoogleMaps .DatosContacto .Column p.Boton span {color: #FFF; display: inline-block; float: left;margin: 3px 0 0 14px;}
+.GoogleMaps .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+/* LISTADO */
+#LISTADO .Buscador { padding:10px 20px 12px 20px;}
+#LISTADO .Buscador p { float:left; clear:none; margin:0 0.5em 1em 0.5em;}
+#LISTADO .Buscador h1 { margin-bottom:0; font-size:1.8em; line-height:1.2em; font-weight:400; text-align:left; float:left; margin:8px 0 0 0;clear:none; width:90%; position:relative}
+#LISTADO .Buscador p.Icon { display:block; float:right; width:35px; height:35px; margin:0 0 0 0; clear:none;}
+#LISTADO .Buscador .Icon img { display:block; width:100%}
+#LISTADO .Buscador #DivForm { display:none; padding-top:10px; height:100%; overflow:hidden; clear:both}
+#LISTADO .Buscador p.w-15 { width:45%;}
+#LISTADO .Buscador p.w-30 { width:45%;}
+#LISTADO .Buscador .Submit {width:94%;margin:0 0.5em 1em 0.5em; float:none; clear:both;}
+#LISTADO .InfoResultados h2.w-80 { float:none; width:100%; font-size:1.5em; margin-bottom:1em;}
+#LISTADO .InfoResultados p.w-20 {float:none; width:92%; border:1px solid #CCC; padding:0.4em 1em 0 1em; clear:both; margin:0 0 1em 0;}
+
+/* FICHA */
+/* Caracteristicas */
+.Caracteristicas { width:100%; float:left; padding:40px 35px 22px 35px;}
+.Caracteristicas .Breathcrums { margin-bottom:2em}
+.Caracteristicas .Breathcrums li { font-size:1.4em; background: url(../img/iconos/ico-breath-arrow.png) 0 8px no-repeat; padding-left:12px; display:inline; margin-right:5px;color:#000;letter-spacing:0.01em;}
+.Caracteristicas .Breathcrums li:first-child { background: none; padding-left:0;}
+.Caracteristicas .Breathcrums li a { color:#000;}
+.Caracteristicas .Breathcrums li a:hover { text-decoration:underline;}
+.Caracteristicas h1 { color:#bf1e2e; font-size:2.4em;line-height:1em; font-weight:400;margin-bottom:1em;}
+.Caracteristicas p { margin-bottom:1.5em}
+.Caracteristicas p.Precio { font-size:4.3em; line-height:1em; font-weight:700; color:#bf1e2e; margin-bottom:0.2em;}
+.Caracteristicas p.Cuota {font-size:2.6em;line-height:1em; font-weight:400; color:#000;margin-bottom:1em;}
+.Caracteristicas .Datos { margin-bottom:5em;}
+.Caracteristicas .Datos li {color:#000; font-size:1.6em; line-height:1em; margin-bottom:0.8em; font-weight:300; letter-spacing:0.06em;}
+.Caracteristicas .Datos li strong {font-weight:700;}
+.Caracteristicas p.Submit { text-align:center;}
+.Caracteristicas p.Submit a { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif;}
+
+/* Carrusel */
+.Carrusel {width:100%;}
+.owl-controls {visibility:hidden;}
+
+/* Formulario de solicitud de informacion */
+.FormInfo {width:100%; float:left; background-color:#e7e2e1; padding:22px 35px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; border-top:1px solid #FFF;}
+.FormInfo h3 { font-size:1.8em; color:#bf1e2e; margin-bottom:1em; font-weight:400; padding-left:10px;letter-spacing:0.05em;}
+.FormInfo p { margin-bottom:1.5em}
+.FormInfo p label { display:block; font-size:1.8em; color:#000; font-weight:400; letter-spacing:0.05em; padding-left:10px; margin-bottom:0.3em}
+.FormInfo p input.TXT { color:#666; width:100%}
+.FormInfo p textarea.TXT {color:#666; width:100%; height:180px;}
+.FormInfo p.Legal { text-align:center;}
+.FormInfo p.Legal label { display:inline; font-size:1.6em; color:#666; font-weight:300; padding-left:5px}
+.FormInfo p.Legal label a { color:#bf1e2e;}
+.FormInfo p.Legal label a:hover { color:#bf1e2e;}
+.FormInfo p.Submit { text-align:center;}
+.FormInfo p.Submit input { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+/* Informacion adicional del vehículo */
+.InfoAdicional {width:100%; float:none; min-height:100%; padding:10px 28px 40px 46px;}
+.InfoAdicional h2 { font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:700; letter-spacing:0.08em; margin-bottom:1.5em; margin-top:2em;}
+.InfoAdicional p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em;margin-bottom:1em;}
+.InfoAdicional p strong { font-weight:700;}
+.InfoAdicional ul {font-family: 'Source Sans Pro', sans-serif;font-size:1.6em; line-height:1.250em; padding-left:24px;}
+.InfoAdicional ul li {margin-bottom:0.4em; background:url(../img/bullets/red-bullet.png) 0 8px no-repeat; padding-left:12px;}
+
+/* Modulo de Informacion de Contacto Tipo 2*/
+.InfoContacto { position:static;width:100%; float:left;}
+.InfoContacto .DatosContacto { width:100%; position:static; margin-left:0; height:100%; overflow:hidden;}
+.InfoContacto .DatosContacto .Column { float:none; width:100%;height:auto; background:rgba(0,0,0,0.8);-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; padding: 24px 29px; margin:0 0 0 0;}
+.InfoContacto .DatosContacto .Column h4 { font-size:2.8em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.InfoContacto .DatosContacto .Column ul { margin-bottom:1.5em;}
+.InfoContacto .DatosContacto .Column li { font-size:2em;}
+.InfoContacto .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.InfoContacto .DatosContacto .Column p img { width:100%;}
+.InfoContacto .DatosContacto .Column #googleMap { width:100%; height:200px; margin-bottom:1.5em;}
+.InfoContacto .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden; font-size:1.8em}
+.InfoContacto .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px;}
+.InfoContacto .DatosContacto .Column p.Boton span { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px;}
+.InfoContacto .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+/* Modulo Banners */
+.ModBanners {width:100%; float:none; padding:40px 20px; height:100%; overflow:hidden;}
+.ModBanners .Column { margin:0 1.5%; width:30%;}
+
+/* GARANTIA */
+.Garantia .Imagen { width:30%;}
+.Garantia .Texto {width:70%; margin-left:0; padding-top:15px;}
+.Garantia .Texto h2 { font-size:2.2em;}
+.Garantia .Texto p.Precio { font-size:2.2em; padding:5px 10px}
+
+/* TASACION */
+.Aside { width:100%; padding-top:30px}
+.Aside.Single { width:100%; padding-top:0}
+.Aside .ColBanner { display:none;}
+.Aside .ColTexto {width:100%; margin:0 auto; padding: 0 30px 20px 30px;}
+.FormTasacion { width:100%; padding:30px 20px 50px 30px;}
+.FormTasacion .Formulario p { margin-right:0;}
+.FormTasacion .Formulario p.w-45 {width:95%;}
+.FormTasacion .Formulario p.w-20 {width:95%;}
+.FormTasacion .Formulario p.w-70 {width:95%;}
+.FormTasacion .Formulario p.w-95 {width:95%;}
+.FormTasacion span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormTasacion .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormTasacion .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+.FormTasacion .Formulario p.Legal { padding-left:10px; margin-top:10px; float:left;}
+.FormTasacion .Formulario p.Submit { text-align:center; float:none;margin-top:0; clear:both;}
+.FormTasacion.Pagina404 { width:100%; float:none; padding-bottom:10em; padding-right:5em; background:#e7e2e1;}
+
+
+/* FINANCIACION */
+.Financiacion {width:100%; padding:30px 20px 50px 30px; min-height:100%;}
+
+
+/* CONTACTO */
+.FormContacto { width:100%; padding:30px 20px 50px 30px;}
+.FormContacto .Formulario p { margin-right:0;}
+.FormContacto .Formulario p.w-45 {width:95%;}
+.FormContacto .Formulario p.w-20 {width:95%;}
+.FormContacto .Formulario p.w-95 {width:95%;}
+.FormContacto span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormContacto .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormContacto .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+.FormContacto .Formulario p.Legal { padding-left:10px; margin-top:10px; float:left;}
+.FormContacto .Formulario p.Submit { text-align:center; float:none;margin-top:0; clear:both;}
+
+.InfoContacto.Tipo2 { width:100%;}
+.InfoContacto.Tipo2 #googleMap.Single {height:200px; width:100%;}
+.InfoContacto.Tipo2 .DatosContacto { width:100%; float:none; margin:0 auto; height:100%; overflow:hidden;}
+.InfoContacto.Tipo2 .DatosContacto .Column {padding: 20px 20px 0 20px; width:100%; height:100%; overflow:hidden;}
+.InfoContacto.Tipo2 .DatosContacto .Column h4 { font-size: 2.4em; line-height: 1em; margin-bottom: 1em; color: #ed1f24; font-weight: 400; text-transform: uppercase;}
+.InfoContacto.Tipo2 .DatosContacto .Column li { font-size:1.4em;line-height:1.4em; margin-bottom:0.8em; letter-spacing:0.1em;}
+.InfoContacto.Tipo2 .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.InfoContacto.Tipo2 .DatosContacto .Column p img { width:100%;}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 14px}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton span {color: #FFF; display: inline-block; float: left;margin: 3px 0 0 14px;}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+
+/* POPUP */
+#POPUP .InfoReserva { width:100%; float:none; padding:20px 0}
+#POPUP .InfoReserva img { display:none;}
+#POPUP .FormInfo { width:100%; float:none;}
+
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+@media screen and (max-width: 480px) {
+/* body {background:#C93;}  marron */
+
+/* ESTRUCTURA --------------------------------------------------------------------------------------------------- */
+body { width:99%;padding:0 0; margin:0 auto; overflow-x: hidden;}
+.Grid { width:100%;padding:0 0; overflow:hidden;}
+.FullWidth { width:100%; padding:0 0; overflow:hidden;}
+
+/* CABECERA --------------------------------------------------------------------------------------------------- */
+#menu { display:none; }
+.slicknav_menu { display:block; }
+
+header { height:auto;}
+header .Grid { padding:10px;}
+header p {  width:50%; text-align:center; float:none; margin:0 auto;}
+header nav { width:0;}
+header nav li { font-size:1.5em; display:inline; margin:0 5px}
+header .MenuSoporte {margin-bottom: 16px; width:100%; float:none; text-align:center}
+header .MenuSoporte li {float:none; display:inline-block;}
+#menu { display:none; }
+.slicknav_menu { display:block; }
+header .MenuSoporte {padding-bottom:30px; position:relative; margin-bottom:0;}
+header .MenuSoporte li.Tel { overflow:hidden; cursor:pointer; height:100%; overflow:visible; position:static;}
+header .MenuSoporte li.Tel span {float:none; text-align:center; display:block; width:250px; margin:0 0 0 0; position:absolute; bottom:0; left:50%; margin-left:-125px;}
+#Alerta div {width:95%; margin:0 auto;}
+
+
+/* FOOTER --------------------------------------------------------------------------------------------------- */
+footer .Grid { width:100%; padding:28px 10px 20px 10px;}
+footer div.Logo { width:50%;}
+footer nav { width:100%; text-align:left; clear:both;}
+footer nav li { font-size:1em; display:inline; margin:0 2px}
+footer nav li:first-child { margin:0 2px 0 0;}
+footer nav li:last-child { margin:0 0 0 2px;}
+footer .MenuSoporte .Grid { padding:20px 10px; }
+footer .MenuSoporte ul { text-align:left; padding:5px 0;width:100%;}
+footer .MenuSoporte ul li { display:inline; font-size:1em; color:#FFF; font-family:Arial, Helvetica, sans-serif; margin-left:5px;}
+footer .MenuSoporte ul li a { color:#FFF; margin-right:5px; display:inline-block;}
+
+/* CONTENIDO --------------------------------------------------------------------------------------------------- */
+/* HOME */
+.Buscador { width:100%; padding:10px 20px 12px 20px; min-height:100%;}
+.Buscador h1 { margin-bottom:20px; font-size:1.6em; line-height:1.1em; font-weight:400; text-align:left; float:left; margin:8px 0 0 0;clear:none; width:80%; position:relative}
+.Buscador .Icon { display:block; float:right; width:30px; height:30px; margin:0 0 0 0; clear:none;}
+.Buscador .Icon img { display:block; width:100%}
+.Buscador #DivForm { display:none; padding-top:10px; height:100%; overflow:hidden; clear:both}
+.Buscador span.ui-selectmenu-button { font-size:0.8em; letter-spacing:0.05em;}
+.Buscador p { margin-bottom:0.4em;}
+.Buscador p .w-50 { float:none; width:100%; margin-bottom:0.4em;}
+.Buscador p .w-50:last-child { margin-bottom:0;}
+.Buscador .Submit { margin-top:1.2em; margin-bottom:0;}
+.Buscador .Submit input { font-size:1em; padding:10px 0;}
+.Slider { width:100%; float:left;}
+.Slider .Imagen {min-height:310px;}
+.Slider .Texto {min-height:inherit; overflow:hidden; padding:12px 10px 10px 10px;}
+.Slider .Texto .Modelo { width:70%;}
+.Slider .Texto .Modelo h2 {font-size:1.5em; line-height:1em; margin-bottom: 0.278em;}
+.Slider .Texto .Modelo p {font-size: 1.1em;}
+.Slider .Texto .Precio { width:30%;}
+.Slider .Texto .Precio h3 {font-size:2em; line-height: 1em; margin-bottom: 0.167em;}
+
+.Mod4Col .Column { width:100%; margin:0 0;}
+.OfertasHome { margin-top:1em;}
+.OfertasHome .Column { background-color:#e7e2e1; min-height:100%; height:100%; overflow:hidden; margin-bottom:1em; width:100%;}
+.OfertasHome .Column img { float:left; margin-top:1.5em;}
+.OfertasHome .Column > span { height:100%; display:block; background-color:transparent;max-width:50%; float:left;}
+.OfertasHome .Column .Texto {padding:14px; height:100%; overflow:hidden;}
+.OfertasHome .Column .Texto h3 { min-height:100%; color:#bf1e2e; font-size:1.8em; line-height:1.250em; margin-bottom:0.3em;}
+.OfertasHome .Column .Texto h3 br { display:none;}
+.OfertasHome .Column .Texto ul { float:none; width:100%; font-size:1.4em; color:#000; line-height:1.250em;min-height:100%;}
+.OfertasHome .Column .Texto ul li { display:inline;}
+.OfertasHome .Column .Texto p.Precio { float:none; width:100%; height:100%; overflow:hidden; text-align:left; font-size:2.4em; line-height:1.125em; min-height:100%; padding-top:14px;}
+.OfertasHome .Column .Texto p.Precio strong { display:block; color:#bf1e2e; font-weight:700; float:none;display:block;}
+.OfertasHome .Column .Texto p.Precio span { font-size:0.750em;float:none; display:block; line-height:1.7em;}
+
+.GoogleMaps { position:relative; width:100%;}
+.GoogleMaps #googleMap {height:200px;}
+.GoogleMaps .DatosContacto { width:100%; position: static; left:0; float:none; margin:0 auto; height:1px; overflow:visible; padding:0 10px}
+.GoogleMaps .DatosContacto .Column {padding: 20px 20px 0 20px; width:100%; height:auto;}
+.GoogleMaps .DatosContacto .Column h4 { font-size:2.4em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.GoogleMaps .DatosContacto .Column li { font-size:1.4em;line-height:1.4em; margin-bottom:0.8em; letter-spacing:0.1em;}
+.GoogleMaps .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.GoogleMaps .DatosContacto .Column p img { width:100%;}
+.GoogleMaps .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 5px 10px 5px; clear:both; overflow:hidden}
+.GoogleMaps .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 10px; font-size:0.8em;}
+.GoogleMaps .DatosContacto .Column p.Boton span {color: #FFF; display: inline-block; float: left;margin: 3px 0 0 10px;}
+.GoogleMaps .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 10px;}
+
+/* LISTADO */
+#LISTADO .Buscador p { float:left; clear:none; margin:0 10px 20px 10px}
+#LISTADO .Buscador p.w-15 { width:95%;}
+#LISTADO .Buscador p.w-30 { width:95%;}
+#LISTADO .Buscador .Submit {width:95%;}
+#LISTADO .Buscador { width:100%; padding:10px 20px 12px 20px; min-height:100%;}
+#LISTADO .Buscador h1 { margin-bottom:20px; font-size:1.6em; line-height:1.1em; font-weight:400; text-align:left; float:left; margin:8px 0 0 0;clear:none; width:80%; position:relative}
+#LISTADO .Buscador .Icon { display:block; float:right; width:30px; height:30px; margin:0 0 0 0; clear:none;}
+#LISTADO .Buscador .Icon img { display:block; width:100%}
+#LISTADO .Buscador #DivForm { display:none; padding-top:10px; height:100%; overflow:hidden; clear:both}
+#LISTADO .InfoResultados h2.w-80 { float:none; width:100%; font-size:1.5em; margin-bottom:1em;}
+#LISTADO .InfoResultados p.w-20 {float:none; width:85%; border:1px solid #CCC; padding:0.4em 1em 0 1em; clear:both; margin:0 0 1em 0;}
+
+/* FICHA */
+/* Caracteristicas */
+.Caracteristicas { width:100%; float:left; padding:40px 35px 22px 35px;}
+.Caracteristicas .Breathcrums { margin-bottom:2em}
+.Caracteristicas .Breathcrums li { font-size:1.4em; background: url(../img/iconos/ico-breath-arrow.png) 0 8px no-repeat; padding-left:12px; display:inline; margin-right:5px;color:#000;letter-spacing:0.01em;}
+.Caracteristicas .Breathcrums li:first-child { background: none; padding-left:0;}
+.Caracteristicas .Breathcrums li a { color:#000;}
+.Caracteristicas .Breathcrums li a:hover { text-decoration:underline;}
+.Caracteristicas h1 { color:#bf1e2e; font-size:2.4em;line-height:1em; font-weight:400;margin-bottom:1em;}
+.Caracteristicas p { margin-bottom:1.5em}
+.Caracteristicas p.Precio { font-size:4.3em; line-height:1em; font-weight:700; color:#bf1e2e; margin-bottom:0.2em;}
+.Caracteristicas p.Cuota {font-size:2.6em;line-height:1em; font-weight:400; color:#000;margin-bottom:1em;}
+.Caracteristicas .Datos { margin-bottom:5em;}
+.Caracteristicas .Datos li {color:#000; font-size:1.6em; line-height:1em; margin-bottom:0.8em; font-weight:300; letter-spacing:0.06em;}
+.Caracteristicas .Datos li strong {font-weight:700;}
+.Caracteristicas p.Submit { text-align:center;}
+.Caracteristicas p.Submit a { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif;}
+
+/* Carrusel */
+.Carrusel {width:100%;}
+.owl-controls {visibility:hidden;}
+
+/* Formulario de solicitud de informacion */
+.FormInfo {width:100%; float:left; background-color:#e7e2e1; padding:22px 35px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; border-top:1px solid #FFF;}
+.FormInfo h3 { font-size:1.8em; color:#bf1e2e; margin-bottom:1em; font-weight:400; padding-left:10px;letter-spacing:0.05em;}
+.FormInfo p { margin-bottom:1.5em}
+.FormInfo p label { display:block; font-size:1.8em; color:#000; font-weight:400; letter-spacing:0.05em; padding-left:10px; margin-bottom:0.3em}
+.FormInfo p input.TXT { color:#666; width:100%}
+.FormInfo p textarea.TXT {color:#666; width:100%; height:180px;}
+.FormInfo p.Legal { text-align:center;}
+.FormInfo p.Legal label { display:inline; font-size:1.6em; color:#666; font-weight:300; padding-left:5px}
+.FormInfo p.Legal label a { color:#bf1e2e;}
+.FormInfo p.Legal label a:hover { color:#bf1e2e;}
+.FormInfo p.Submit { text-align:center;}
+.FormInfo p.Submit input { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+/* Informacion adicional del vehículo */
+.InfoAdicional {width:100%; float:none; min-height:100%; padding:10px 28px 40px 46px;}
+.InfoAdicional h2 { font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:700; letter-spacing:0.08em; margin-bottom:1.5em; margin-top:2em;}
+.InfoAdicional p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em;margin-bottom:1em;}
+.InfoAdicional p strong { font-weight:700;}
+.InfoAdicional ul {font-family: 'Source Sans Pro', sans-serif;font-size:1.6em; line-height:1.250em; padding-left:24px;}
+.InfoAdicional ul li {margin-bottom:0.4em; background:url(../img/bullets/red-bullet.png) 0 8px no-repeat; padding-left:12px;}
+
+/* Modulo de Informacion de Contacto Tipo 2*/
+.InfoContacto { position:static;width:100%; float:left;}
+.InfoContacto .DatosContacto { width:100%; position:static; margin-left:0; height:100%; overflow:hidden;}
+.InfoContacto .DatosContacto .Column { float:none; width:100%;height:auto; background:rgba(0,0,0,0.8);-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; padding: 24px 29px; margin:0 0 0 0;}
+.InfoContacto .DatosContacto .Column h4 { font-size:2.8em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.InfoContacto .DatosContacto .Column ul { margin-bottom:1.5em;}
+.InfoContacto .DatosContacto .Column li { font-size:2em;}
+.InfoContacto .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.InfoContacto .DatosContacto .Column p img { width:100%;}
+.InfoContacto .DatosContacto .Column #googleMap { width:100%; height:200px; margin-bottom:1.5em;}
+.InfoContacto .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 6px; clear:both; overflow:hidden; font-size:1.5em}
+.InfoContacto .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 5px; letter-spacing:0;}
+.InfoContacto .DatosContacto .Column p.Boton span { color:#FFF;display:inline-block; float:left; margin:3px 0 0 5px}
+.InfoContacto .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 15px 0 0}
+
+/* Modulo Banners */
+.ModBanners {width:100%; float:none; padding:40px 20px; height:100%; overflow:hidden;}
+.ModBanners .Column { margin:0 1.5%; width:30%;}
+
+/* GARANTIA */
+#STATIC h1 { padding-left:0; text-align:center; letter-spacing:0.1em}
+.Garantia .Imagen { width:80%; margin:0 auto; text-align:center; float:none;}
+.Garantia .Imagen img { width:50%;display: block;margin:0 auto;}
+.Garantia .Texto {width:90%; margin:0 auto 0 auto; float:none; padding-top:15px;}
+.Garantia .Texto h2 { font-size:2.2em;}
+.Garantia .Texto p.Precio { font-size:2.2em; padding:5px 10px}
+.Garantia.Plus .Texto { padding:0 0 0 0;}
+
+/* TASACION */
+.Aside { width:100%; padding-top:30px;}
+.Aside.Single { width:100%; padding-top:0;}
+.Aside .ColBanner { display:none;}
+.Aside .ColTexto {width:100%; margin:0 auto; padding: 0 30px 20px 30px;}
+.FormTasacion { width:100%; padding:30px 20px 50px 30px;}
+.FormTasacion .Formulario p { margin-right:0;}
+.FormTasacion .Formulario p.w-45 {width:95%;}
+.FormTasacion .Formulario p.w-20 {width:95%;}
+.FormTasacion .Formulario p.w-95 {width:95%;}
+.FormTasacion span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormTasacion .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormTasacion .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+.FormTasacion .Formulario p.Legal { padding-left:10px; margin-top:10px; float:left;}
+.FormTasacion .Formulario p.Submit { text-align:center; float:none;margin-top:0; clear:both;}
+.FormTasacion.Pagina404 { width:100%; float:none; padding-bottom:10em; padding-right:5em; background:#e7e2e1;}
+
+/* FINANCIACION */
+.Financiacion {width:100%; padding:30px 20px 50px 30px; min-height:100%;}
+
+
+/* CONTACTO */
+.FormContacto { width:100%; padding:30px 20px 50px 30px;}
+.FormContacto .Formulario p { margin-right:0;}
+.FormContacto .Formulario p.w-45 {width:95%;}
+.FormContacto .Formulario p.w-20 {width:95%;}
+.FormContacto .Formulario p.w-95 {width:95%;}
+.FormContacto span.ui-selectmenu-button { height:41px; padding:6px 0 0 0;}
+.FormContacto .ui-selectmenu-button span.ui-icon {right: 10px; width:25px;}
+.FormContacto .ui-selectmenu-text { padding-left:10px;font-size:0.889em;}
+.FormContacto .Formulario p.Legal { padding-left:10px; margin-top:10px; float:left;}
+.FormContacto .Formulario p.Submit { text-align:center; float:none;margin-top:0; clear:both;}
+
+.InfoContacto.Tipo2 { width:100%;}
+.InfoContacto.Tipo2 #googleMap.Single {height:200px; width:100%;}
+.InfoContacto.Tipo2 .DatosContacto { width:100%; float:none; margin:0 auto; height:100%; overflow:hidden;}
+.InfoContacto.Tipo2 .DatosContacto .Column {padding: 20px 20px 0 20px; width:100%; height:100%; overflow:hidden;}
+.InfoContacto.Tipo2 .DatosContacto .Column h4 { font-size: 2.4em; line-height: 1em; margin-bottom: 1em; color: #ed1f24; font-weight: 400; text-transform: uppercase;}
+.InfoContacto.Tipo2 .DatosContacto .Column li { font-size:1.4em;line-height:1.4em; margin-bottom:0.8em; letter-spacing:0.1em;}
+.InfoContacto.Tipo2 .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.InfoContacto.Tipo2 .DatosContacto .Column p img { width:100%;}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton a { color: #FFF;  display: inline-block;  float: left;  margin: 3px 0 0 10px;  font-size: 0.8em; letter-spacing: 0.1em;}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton span {color: #FFF; display: inline-block; float: left;margin: 3px 0 0 14px;}
+.InfoContacto.Tipo2 .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+/* POPUP */
+#POPUP .InfoReserva { width:100%; float:none; padding:20px 0}
+#POPUP .InfoReserva img { display:none;}
+#POPUP .InfoReserva .Texto { padding:0 2em 0 2em;}
+#POPUP .InfoReserva h1 {font-size:1.5em;line-height:1.4em;margin-bottom:0.5em; font-weight:500}
+#POPUP .InfoReserva h2 {font-size:1.5em;line-height:1.4em;margin-bottom:0;}
+#POPUP .FormInfo { width:100%; float:none;padding: 20px;}
+#POPUP .FormInfo p label {font-size: 1.5em; margin-bottom: 0.3em;}
+#POPUP input.TXT {font-size: 1.5em; line-height: 1.2em; padding: 8px 10px;}
+
+}
+
+
+
+
+
+

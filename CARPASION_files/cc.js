@@ -1,0 +1,1 @@
+if(console){var cookiedomainwarning='Error: The domain WWW.CARPASION.COM is not authorized to show the cookie banner for domain group ID 04abaa68-1180-458a-bc2d-051995a863f6. Please add it to the domain group in the Cookiebot Manager to authorize the domain.';if(typeof console.warn === 'function'){console.warn(cookiedomainwarning)}else{console.log(cookiedomainwarning)}};

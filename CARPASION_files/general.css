@@ -1,0 +1,446 @@
+/* ESTILOS GENERALES //////////////////////////////////////////////////////////////////////////////////////////////// */
+/* ESTRUCTURA //////////////////////////////////////////////////////////////////////////////////////////////// */
+html{height: 100%}
+body{height: 100%; margin: 0; padding: 0}
+.Main { width:100%; margin:0 auto;}
+.Grid { width:1200px; margin:0 auto; padding:0 10px; height:100%; overflow:hidden;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box;}
+.FullWidth { width:1200px; margin:0 auto; height:100%; overflow:hidden;}
+
+/* CABECERA -------------------------------------------------- */
+header { height:146px; background-color:#000;}
+header .Grid { padding:28px 20px 0 50px;}
+header p { float:left; width:300px;}
+header p img {width:100%;}
+header .MenuSoporte { float:right; margin-bottom:22px; overflow:hidden}
+header .MenuSoporte ul { float:right}
+header .MenuSoporte li { display:block; float:left; margin:0 5px;font-size:1.6em; font-weight:300;}
+header .MenuSoporte li i { width:36px; height:39px; display:block; float:left; margin:0 0;position:relative; top:3px;}
+header .MenuSoporte li i img { width:100%;}
+header .MenuSoporte li.Tel i { float:right;z-index:99;}
+header .MenuSoporte li.Tel { overflow:hidden; cursor:pointer; height:100%; overflow:hidden; position:relative;}
+header .MenuSoporte li.Tel span { display:none;color:#FFF; float:left; margin:4px 10px 0 0;padding:0 0 0 0; color:#FFF; padding:3px 0 4px 0;line-height:1.8em;}
+header .MenuSoporte li.Tel span a {color:#FFF; margin: 0 5px;}
+header nav { float:right; width:70%; text-align:right;}
+header nav li { font-size:1.8em; line-height:1.167em; color:#FFF; text-transform:uppercase; display:inline; margin:0 10px}
+header nav li a { color:#FFF;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;}
+header nav li a:hover { color:#a1a1a1;}
+header nav li a.Activo { color:#bf1e2e;}
+.slicknav_menu { display:none; }
+
+#Alerta { display:none;left:0px;right:0px;top:0px;width:100%;background:#a51723;width:100%;padding:15px 10px;}
+#Alerta div {width:60%; margin:0 auto;}
+#Alerta div p {margin:0;font-size:16px; line-height:22px; color:#FFF; font-family: 'Source Sans Pro', sans-serif;}
+#Alerta div p a {color:#FFF;text-decoration:underline}
+#Alerta div p a.OK {padding:4px 10px 5px 10px;background:#8ec900;text-decoration:none;color:#fff; text-decoration:none;-moz-border-radius:4px;-webkit-border-radius:4px; border-radius:4px;}
+
+/* CONTENIDO -------------------------------------------------- */
+
+/* Decorado */
+/* font-family: 'Oswald', sans-serif; /// font-family: 'Source Sans Pro', sans-serif; */
+
+h1 { font-size:2em; line-height:1em; font-weight:400;}
+
+/* Elementos de formulario */
+input.TXT { background-color:#FFF; border:none; font-family: 'Oswald', sans-serif; font-size:1.6em;line-height:1.250em; font-weight:300;letter-spacing:0.05em; padding:10px 12px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box;}
+textarea.TXT { background-color:#FFF; border:none; font-family: 'Oswald', sans-serif; font-size:1.6em; line-height:1.250em; font-weight:300;letter-spacing:0.05em; padding:10px 12px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box; resize:none}
+input.File { background-color:#FFF; border:none; font-family: 'Oswald', sans-serif; font-weight:300;letter-spacing:0.05em;-webkit-box-sizing:border-box; -moz-box-sizing:border-box; box-sizing:border-box;}
+
+
+::-webkit-input-placeholder {color:#666;}
+:-moz-placeholder {color:#666;opacity:1;}
+::-moz-placeholder {color:#666;opacity:1;}
+:-ms-input-placeholder {color:#666;}
+
+/* FOOTER -------------------------------------------------- */
+footer {background-color:#000;}
+footer .Grid { padding:28px 20px 20px 50px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; height:100%; overflow:hidden;}
+footer div.Logo { float:left; width:300px;}
+footer div.Logo img {width:100%;}
+footer nav { float:right; width:70%; text-align:right; margin-top:0.8em}
+footer nav li { font-size:1.8em; line-height:1.167em; color:#FFF; text-transform:uppercase; display:inline; margin:0 10px}
+footer nav li a { color:#FFF;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;}
+footer nav li a:hover { color:#a1a1a1;}
+footer .MenuSoporte { background-color:#bf1e2e;}
+footer .MenuSoporte .Grid { padding:20px 10px; }
+footer .MenuSoporte ul { text-align:right; padding:5px 0; }
+footer .MenuSoporte ul li { display:inline; font-size:1.4em; color:#FFF; font-family:Arial, Helvetica, sans-serif; margin-left:5px;}
+footer .MenuSoporte ul li a { color:#FFF; margin-right:5px; display:inline-block;}
+footer .MenuSoporte ul li a:hover { margin-top:0; text-decoration:underline;}
+
+/* MODULOS //////////////////////////////////////////////////////////////////////////////////////////////// */
+.Column { float:left; margin:0 10px;}
+.Mod1Col {width:100%; height:100%; overflow:hidden; margin-bottom:2em;}
+.Mod1Col img {width:100%; display:block;}
+.Mod4Col {width:100%; height:100%; overflow:hidden;}
+.Mod4Col .Column { width:280px; margin:0 10px;}
+
+/* Tama�os */
+.w-5 { width:5%;}
+.w-10 { width:10%;}
+.w-15 { width:15%;}
+.w-20 { width:20%;}
+.w-25 { width:25%;}
+.w-30 { width:30%;}
+.w-35 { width:35%;}
+.w-40 { width:40%;}
+.w-45 { width:45%;}
+.w-50 { width:50%;}
+.w-60 { width:60%;}
+.w-65 { width:65%;}
+.w-70 { width:70%;}
+.w-75 { width:75%;}
+.w-80 { width:80%;}
+.w-85 { width:85%;}
+.w-90 { width:90%;}
+.w-95 { width:95%;}
+.w-100 { width:100%;}
+.w-33 { width:33.3333%;}
+
+/* PAGINAS //////////////////////////////////////////////////////////////////////////////////////////////// */
+/* HOME --------------------------------------------------------------------------------------------------- */
+/* Buscador */
+.Buscador { width:400px;float:left;background-color:#bf1e2e; color:#FFF; padding:22px 50px 22px 50px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; min-height:584px;}
+.Buscador h1 { letter-spacing:0.2em; text-align:center; margin-bottom:32px;}
+.Buscador p { font-size:1.8em;line-height:1em; font-weight:300; margin-bottom:1em; clear:both; height:100%; overflow:hidden;}
+.Buscador p .w-50 { display:block; float:left; width:45%}
+.Buscador p .w-50:first-child { margin-right:10%;}
+.Buscador select { font-family: 'Oswald', sans-serif; font-size:1em; font-weight:300;}
+.Buscador .Submit { margin-top:4em; margin-bottom:0;}
+.Buscador .Submit input { border:none; background-color:#FFF; color:#000; font-size:1.333em; padding:12px 0; width:100%; outline:none; font-family: 'Oswald', sans-serif; margin-bottom:5px;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;}
+.Buscador .Submit input:hover {-webkit-box-shadow: 3px 4px 5px rgba(0,0,0,.31); -moz-box-shadow: 3px 4px 5px rgba(0,0,0,.31);box-shadow: 3px 4px 5px rgba(0,0,0,.31);}
+.Buscador .Submit input:active {-webkit-box-shadow: inset 0px 2px 2px 0px rgb(50, 50, 50);-moz-box-shadow: inset 0px 2px 2px 0px rgb(50, 50, 50);box-shadow: inset 0px 2px 2px 0px rgb(50, 50, 50);}
+.Buscador .Icon { display:none;}
+
+/* Slider */
+.Slider { width:780px; float:left; position:relative;}
+.Slider .Imagen img {width:100%; display:block;}
+.Slider .Texto { min-height:82px; width:100%; background-color:#e8e6e5;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; padding:12px 20px 15px 38px; position:absolute;z-index:99; bottom:0; left:0}
+.Slider .Texto .Modelo { float:left; padding-top:8px}
+.Slider .Texto .Modelo h2 { font-size:1.8em; line-height:1em;margin-bottom:0.278em; font-weight:700; color:#bf1e2e;}
+.Slider .Texto .Modelo h2 a { color:#bf1e2e;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;}
+.Slider .Texto .Modelo h2 a:hover { color:#841114;}
+.Slider .Texto .Modelo p {font-size:1.4em; color:#000;}
+.Slider .Texto .Precio { float:right; text-align:right}
+.Slider .Texto .Precio h3 { font-weight:700;color:#bf1e2e;font-size:3em;line-height:1em;margin-bottom:0.167em;}
+.Slider .Texto .Precio p {font-size:1.8em; color:#000;}
+
+/* Ofertas Home */
+.OfertasHome { margin-top:2em;}
+.OfertasHome .Column { background-color:#e7e2e1; min-height:370px; margin-bottom:1.8em;}
+.OfertasHome .Column > span { height:210px; display:table; background-color:#000;}
+.OfertasHome .Column > span a { display:table-cell; vertical-align:middle;}
+.OfertasHome .Column a img { width:100%; display:block;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;}
+.OfertasHome .Column a:hover { text-decoration:underline;}
+.OfertasHome .Column a:hover img {opacity:0.7;filter:alpha(opacity=70);}
+.OfertasHome .Column .Texto {padding:14px; height:100%; overflow:hidden;}
+.OfertasHome .Column .Texto h3 { min-height:38px; color:#bf1e2e; font-size:1.6em; line-height:1.250em; margin-bottom:1.2em;}
+.OfertasHome .Column .Texto h3 a { color:#bf1e2e;}
+.OfertasHome .Column .Texto ul { float:left; width:50%; font-size:1.4em; color:#000; line-height:1.250em;min-height:70px;}
+.OfertasHome .Column .Texto ul li {}
+.OfertasHome .Column .Texto p.Precio { float:right; width:50%; text-align:right; font-size:2.4em; line-height:1.125em; min-height:56px; padding-top:14px;}
+.OfertasHome .Column .Texto p.Precio strong { display:block; color:#bf1e2e; font-weight:700;}
+.OfertasHome .Column .Texto p.Precio span { font-size:0.750em;}
+
+/* Google Maps */
+.GoogleMaps { position:relative;}
+.GoogleMaps .DatosContacto { width:1200px; position:absolute; left:50%; margin-left:-600px;height:1px; overflow:visible;}
+.GoogleMaps #googleMap { width:100%; height:454px;}
+.GoogleMaps .DatosContacto .Column { float:right; width:400px;height:454px; background:rgba(0,0,0,0.8);-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; padding: 24px 29px 0 29px;z-index:999; position:relative}
+.GoogleMaps .DatosContacto .Column h4 { font-size:2.4em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.GoogleMaps .DatosContacto .Column ul { margin-bottom:1.5em;}
+.GoogleMaps .DatosContacto .Column li { font-size:1.4em;line-height:1em; color:#FFF; font-weight:300; /*text-transform:uppercase;*/ margin-bottom:0.8em; letter-spacing:0.1em}
+.GoogleMaps .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.GoogleMaps .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden;}
+.GoogleMaps .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px;letter-spacing:0.1em;}
+.GoogleMaps .DatosContacto .Column p.Boton span { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px;}
+.GoogleMaps .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+/* PAGINA LISTADO ----------------------------------------------------------------------------------------- */
+#LISTADO .Buscador { width:100%; float:none; min-height:100%; height:100%; overflow:hidden;padding:22px 60px 30px 55px; margin-bottom:2em;}
+#LISTADO .Buscador h1 { text-align:left; margin-left:10px;}
+#LISTADO .Buscador p { float:left; clear:none; margin:0 10px 20px 10px}
+#LISTADO .Buscador p.w-15 { width:150px;}
+#LISTADO .Buscador .Submit { margin-top:0; margin-bottom:0; float:left; width:320px;}
+#LISTADO .Buscador .Submit input { padding:8px 0; width:100%; }
+#LISTADO .InfoResultados { height:100%; overflow:hidden; border-bottom:1px solid #bf1e2e; padding:0 1em 1em 2em;}
+#LISTADO .InfoResultados p { font-size:1.8em; color:#000;}
+#LISTADO .InfoResultados h2.w-80 { font-size:1.8em;float:left; font-family: 'Source Sans Pro', sans-serif; font-weight:normal; padding-top:0.5em;}
+#LISTADO .InfoResultados p.w-20 {float:right; text-align:right;}
+#LISTADO .VerMasCoches {border-top:1px solid #bf1e2e; padding:2em 0 3em 0;}
+#LISTADO .VerMasCoches p { text-align:center; font-size:2.4em; color:#bf1e2e;}
+#LISTADO .VerMasCoches p a {color:#bf1e2e;-webkit-transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out; transition:all 0.1s ease-out;position:relative; top:0}
+#LISTADO .VerMasCoches p a:hover {color:#bf5e67; position:relative; top:-3px}
+
+/* FICHA -------------------------------------------------------------------------------------------------- */
+/* Caracteristicas */
+.Caracteristicas {width:400px; float:left; background-color:#eeebea; padding:22px 35px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box;}
+.Caracteristicas .Breathcrums { margin-bottom:2em}
+.Caracteristicas .Breathcrums li { font-size:1.3em; background: url(../img/iconos/ico-breath-arrow.png) 0 8px no-repeat; padding-left:10px; display:inline; margin-right:3px;color:#000;letter-spacing:0.01em;}
+.Caracteristicas .Breathcrums li:first-child { background: none; padding-left:0;}
+.Caracteristicas .Breathcrums li a { color:#000;}
+.Caracteristicas .Breathcrums li a:hover { text-decoration:underline;}
+.Caracteristicas h1 { color:#bf1e2e; font-size:2.4em;line-height:1em; font-weight:400;margin-bottom:1em;}
+.Caracteristicas p { margin-bottom:1.5em}
+.Caracteristicas p.Precio { font-size:4.3em; line-height:1em; font-weight:700; color:#bf1e2e; margin-bottom:0.2em;}
+.Caracteristicas p.Cuota {font-size:2.6em;line-height:1em; font-weight:400; color:#000;margin-bottom:1em;}
+.Caracteristicas .Datos { margin-bottom:5em;}
+.Caracteristicas .Datos li {color:#000; font-size:1.6em; line-height:1em; margin-bottom:0.8em; font-weight:300; letter-spacing:0.06em;}
+.Caracteristicas .Datos li strong {font-weight:700;}
+.Caracteristicas p.Submit { text-align:center;}
+.Caracteristicas p.Submit input { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif;}
+.Caracteristicas p.Submit input.Red { background-color:#bf1e2e;}
+.Caracteristicas p.Submit input.Black {background-color:#000}
+.Caracteristicas p.Submit a { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif; display:block;}
+.Caracteristicas p.Submit a.Red { background-color:#bf1e2e;}
+.Caracteristicas p.Submit a.Black {background-color:#000;}
+
+.Caracteristicas p.Submit a.TLF { width:49%;}
+.Caracteristicas p.Submit a.TLF:first-child { float:left}
+.Caracteristicas p.Submit a.TLF:last-child { float:right}
+
+/* Carrusel */
+.Carrusel { width:780px; float:right;}
+.Carrusel .Imagen img {width:100%; display:block;}
+
+#sync1 {}
+#sync1 .item { margin:0; text-align: center;}
+#sync1 .item img { display:block; width:100%;}
+#sync2 { background-color: #eeebea;}
+#sync2 .item { margin:0;color: #FFF;text-align: center;cursor: pointer;}
+#sync2 .item img { width:100%; display:block}
+#sync2 .synced .item { background-color:#000;}
+#sync2 .synced .item img { opacity:0.4}
+.owl-controls { position:absolute; width:100%;}
+.owl-controls .owl-buttons { position:absolute; z-index:999; width:100%;}
+.owl-controls .owl-prev { width:24px; height:58px; background: url(../img/iconos/ico-prev-carousel.png) 0 center no-repeat; position:absolute; left:0;}
+.owl-controls .owl-next {width:24px; height:58px; background: url(../img/iconos/ico-next-carousel.png) 0 center no-repeat; position:absolute; right:0;}
+
+/* Formulario de solicitud de informacion */
+.FormInfo {width:400px; float:left; background-color:#e7e2e1; padding:22px 35px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; border-top:1px solid #FFF;}
+.FormInfo h3 { font-size:1.8em; color:#bf1e2e; margin-bottom:1em; font-weight:400; padding-left:10px;letter-spacing:0.05em;}
+.FormInfo p { margin-bottom:1.5em}
+.FormInfo p label { display:block; font-size:1.8em; color:#000; font-weight:400; letter-spacing:0.05em; padding-left:10px; margin-bottom:0.3em}
+.FormInfo p input.TXT { color:#666; width:100%}
+.FormInfo p textarea.TXT {color:#666; width:100%; height:100px;}
+.FormInfo p.Legal { text-align:center;}
+.FormInfo p.Legal label { display:inline; font-size:1.6em; color:#666; font-weight:300; padding-left:5px}
+.FormInfo p.Legal label a { color:#bf1e2e;}
+.FormInfo p.Legal label a:hover { color:#bf1e2e;}
+.FormInfo p.Submit { text-align:center;}
+.FormInfo p.Submit input { font-size:1.6em; line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+.FormInfo .Lopd { clear:both;}
+.FormInfo .Lopd p { font-family: 'Source Sans Pro', sans-serif;font-size: 1.1em;line-height: 1.250em; margin-bottom: 1em;}
+
+.FormContacto .Formulario .tHeader p.tCell { font-size: 1.6em; }
+.FormContacto .Formulario p.tCell { line-height: 1; padding: 10px 0; margin: 0!important; border-bottom: 1px solid #707070; width: 100%; }
+.FormContacto .Formulario p.tCell a{ color: #bf1e2e; }
+.FormContacto .Formulario p.tCell a:hover{ text-decoration: underline; }
+
+.FormTasacion .Formulario .tHeader p.tCell { font-size: 1.6em; }
+.FormTasacion .Formulario p.tCell { line-height: 1; padding: 10px 0; margin: 0!important; border-bottom: 1px solid #707070; width: 100%; }
+.FormTasacion .Formulario p.tCell a{ color: #bf1e2e; }
+.FormTasacion .Formulario p.tCell a:hover{ text-decoration: underline; }
+
+
+
+/* Informacion adicional del veh�culo */
+.InfoAdicional {width:780px; float:right; min-height:695px; padding:30px 28px 30px 46px;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box;}
+.InfoAdicional h2 { font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:700; letter-spacing:0.08em; margin-bottom:1.5em; margin-top:2em;}
+.InfoAdicional p {font-family: 'Source Sans Pro', sans-serif; font-size:1.7em; line-height:1.250em;margin-bottom:1em;}
+.InfoAdicional p a { color:#bf1e2e; text-decoration:underline;}
+.InfoAdicional p strong { font-weight:700;}
+.InfoAdicional ul {font-family: 'Source Sans Pro', sans-serif;font-size:1.7em; line-height:1.250em; padding-left:24px;}
+.InfoAdicional ul li {margin-bottom:0.4em; background:url(../img/bullets/red-bullet.png) 0 8px no-repeat; padding-left:12px;}
+.InfoAdicional ul li a {color:#bf1e2e; text-decoration:underline;}
+
+/* Modulo de Informacion de Contacto Tipo 2*/
+.InfoContacto { position:static;width:400px; float:left;}
+.InfoContacto.Tipo2 { border:1px solid #FFF;}
+.InfoContacto .DatosContacto { width:100%; position:static; margin-left:0; height:100%; overflow:hidden;}
+.InfoContacto .DatosContacto .Column { float:none; width:400px;height:auto; background:rgba(0,0,0,0.8);-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; padding: 24px 29px; margin:0 0 0 0;}
+.InfoContacto .DatosContacto .Column h4 { font-size:2.4em; line-height:1em; margin-bottom:1em; color:#ed1f24; font-weight:400; text-transform:uppercase;}
+.InfoContacto .DatosContacto .Column ul { margin-bottom:1.5em;}
+.InfoContacto .DatosContacto .Column li { font-size:1.4em;line-height:1.2em; color:#FFF; font-weight:300; margin-bottom:0.8em; letter-spacing:0.1em}
+.InfoContacto .DatosContacto .Column p { font-size:1.8em;line-height:1em; margin-bottom:0.8em;}
+.InfoContacto .DatosContacto .Column p img { width:100%;}
+.InfoContacto .DatosContacto .Column #googleMap { width:100%; height:105px; margin-bottom:1.5em;}
+.InfoContacto .DatosContacto #googleMap.Single { width:400px; float:left; height:310px; margin-bottom:0; }
+.InfoContacto .DatosContacto .Column p.Boton { color:#FFF; background:#bf1e2e; display:block; text-align:center; padding:10px 12px; clear:both; overflow:hidden}
+.InfoContacto .DatosContacto .Column p.Boton a { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px;letter-spacing: 0.1em;}
+.InfoContacto .DatosContacto .Column p.Boton span { color:#FFF;display:inline-block; float:left; margin:3px 0 0 15px}
+.InfoContacto .DatosContacto .Column p.Boton i { display:inline-block; float:left; margin:0 0 0 0}
+
+/* Modulo Banners */
+.ModBanners {width:780px; float:right; padding-left:60px;height:100%; overflow:hidden;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box;}
+.ModBanners .Column { margin:0 10px; width:208px; min-height:50px;}
+.ModBanners .Column img { width:100%;height:auto;}
+
+/* Modulo Nota en Ficha */
+.Nota {width:732px; float:right; padding:15px 20px 15px 35px; height:100%; overflow:hidden;-moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; background-color:#eeebea; margin-top:3em;}
+.Nota p {font-family: 'Source Sans Pro', sans-serif; font-size:1.2em; margin-bottom:0.750em;}
+.Nota p .Red { color:#bf1e2e;}
+
+/* GARANTIA ----------------------------------------------------------------------------------------------- */
+#STATIC h1 { font-size:2em; line-height:1em; color:#FFF; background-color:#bf1e2e; padding:28px 0 0 60px; min-height:77px; -moz-box-sizing:border-box;-webkit-box-sizing:border-box;box-sizing:border-box; letter-spacing:0.2em; font-weight:400}
+.Garantia { height:100%; overflow:hidden; border-bottom:1px solid #898989; padding-bottom:20px;}
+.Garantia .Imagen { width:373px; float:left; text-align:center;}
+.Garantia .Imagen img { width:100%; display:block;}
+.Garantia .Texto {width:737px; float:left; margin-left:70px; padding-top:27px; height:100%; overflow:hidden;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box;}
+.Garantia .Texto h2 { font-weight:700; font-size:3em; margin-top:0.2em; margin-bottom:0.5em; float:left;}
+.Garantia .Texto p { font-family: 'Source Sans Pro', sans-serif; font-size:16px; line-height:1.250em; margin-bottom:1em; color:#000; clear:both;}
+.Garantia .Texto p.Precio { font-family: 'Oswald', sans-serif; font-size:3em; float:right; clear:none; background-color:#e7e2e1; padding:10px 28px; margin-bottom:0.4em;}
+.Garantia .Texto p.Info {font-family: 'Oswald', sans-serif; font-size:1.8em; font-weight:700; letter-spacing:0.1em;}
+.Garantia .Texto p.Info a i { float:left; margin-right:8px;-webkit-transition:all 0.1s ease-out; transition:all 0.1s ease-out; -moz-transition:all 0.1s ease-out;}
+.Garantia .Texto p.Info a:hover i {opacity:0.7;filter:alpha(opacity=70);}
+.Garantia .Texto p.Info a span { margin-top:5px; display:inline-block;}
+.Garantia.Premium .Texto h2 { color:#cc9900;}
+.Garantia.Premium .Texto p.Info a {color:#cc9900;}
+.Garantia.Basica { border:none;}
+.Garantia.Basica .Texto h2 { color:#bf1e2e;}
+.Garantia.Basica .Texto p.Info a {color:#bf1e2e;}
+.Garantia.Plus { background-color:#e7e2e1;border:none;}
+.Garantia.Plus .Texto { padding-right:36px;}
+
+/* TASACION ----------------------------------------------------------------------------------------------- */
+.Aside { width:402px; float:left;padding-top:30px;}
+.Aside .ColBanner { text-align:center; width:300px; margin:0 auto 4em auto;}
+.Aside .ColBanner img { width:100%; display:block;}
+.Aside .ColTexto {-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box;width:300px; margin:0 auto; padding: 0 0 40px 40px;}
+.Aside .ColTexto p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em; margin-bottom:1em; }
+.FormTasacion { background-color:#e7e2e1; width:778px; float:left;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box; padding:30px 20px 50px 47px; border-top:1px solid #FFF;border-bottom:1px solid #FFF;}
+.FormTasacion.Enviado { width:100%; float:none; padding-bottom:10em;}
+.FormTasacion h2 {font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:400; letter-spacing:0.08em; margin-bottom:1em;}
+.FormTasacion p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em; margin-bottom:1em;}
+.FormTasacion .Formulario { height:100%; overflow:hidden; padding-top:2em;}
+.FormTasacion .Formulario p { float:left; font-family: 'Oswald', sans-serif; font-size:1.8em; line-height:1.250em; margin:0 1.9em 1.5em 0;}
+.FormTasacion .Formulario p label { display:block; padding:0 0 0 10px; margin-bottom:0.3em; letter-spacing:0.1em; font-weight:300; color:#000;}
+.FormTasacion .Formulario p input.TXT { height:47px;font-size:0.889em; line-height:1.250em; color:#666; width:100%; margin-left:1px;}
+.FormTasacion .Formulario p input.File { height:auto; font-size:16px; line-height:16px; color:#666; width:100%; margin-left:1px; padding:9px 0 9px 10px;}
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+.FormTasacion .Formulario p input.File { padding:12px 0 11px 10px;}
+}
+
+.FormTasacion .Formulario p textarea.TXT {font-size:0.889em; color:#666; line-height:1.250em; width:100%; height:100px; margin-bottom:0.5em; margin-left:1px;}
+.FormTasacion .Formulario p.RadioInline {font-size:1.8em; line-height:1.250em; margin:0 1.9em 1em 0; float:none; clear:both;}
+.FormTasacion .Formulario p.RadioInline label { display:inline;font-size:0.889em; color:#666;height:24px;width:24px;background: url(../img/form/radiobutton.png) 0 0 no-repeat;display:inline-block;cursor:pointer; padding:1px 0 0 28px;margin-left:10px;}
+.FormTasacion .Formulario p.RadioInline input[type=radio] { position: absolute; left: -9999px; margin: 0;}
+.FormTasacion .Formulario p.RadioInline input[type=radio]:checked + label { background-position:0 -26px;}
+.FormTasacion .Formulario p.RadioInline input[type=radio].checked + label { background-position:0 -26px;}
+.FormTasacion .Formulario p.Legal { padding-left:10px; margin-top:3em; float:left;}
+.FormTasacion .Formulario p.Legal label { font-family: 'Source Sans Pro', sans-serif; display:inline; font-size:0.889em; color:#666; font-weight:300; padding-left:5px; letter-spacing:0;}
+.FormTasacion .Formulario p.Legal label a { color:#bf1e2e;}
+.FormTasacion .Formulario p.Legal label a:hover { text-decoration:underline;}
+.FormTasacion .Formulario p.Legal input { float:left; margin-top:7px; margin-right:0;}
+.FormTasacion .Formulario p.Submit { text-align:center; float:right;margin-top:2em;}
+.FormTasacion .Formulario p.Submit input { line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; width:100%; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+/* FINANCIACION ----------------------------------------------------------------------------------------------- */
+.Financiacion { background-color:#e7e2e1; width:778px; float:left;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box; padding:30px 20px 50px 47px; border-top:1px solid #FFF;border-bottom:1px solid #FFF; min-height:680px;}
+.Financiacion h2 {font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:400; letter-spacing:0.08em; margin-bottom:1em;}
+.Financiacion p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em; margin-bottom:1em;}
+
+
+/* CONTACTO ----------------------------------------------------------------------------------------------- */
+.FormContacto { background-color:#e7e2e1; width:778px; float:right;-moz-box-sizing:border-box;-webkit-box-sizing:border-box; box-sizing:border-box; padding:30px 20px 200px 47px; border-top:1px solid #FFF;border-bottom:1px solid #FFF;}
+.FormContacto h2 {font-size:1.8em; line-height:1.250em; color:#bf1e2e;font-weight:400; letter-spacing:0.08em; margin-bottom:1em;}
+.FormContacto p {font-family: 'Source Sans Pro', sans-serif; font-size:1.6em; line-height:1.250em; margin-bottom:1em;}
+.FormContacto .Formulario { height:100%; overflow:hidden; padding-top:2em;}
+.FormContacto .Formulario p { float:left; font-family: 'Oswald', sans-serif; font-size:1.8em; line-height:1.250em; margin:0 1.9em 1.5em 0;}
+.FormContacto .Formulario p label { display:block; padding:0 0 0 10px; margin-bottom:0.3em; letter-spacing:0.1em; font-weight:400; color:#000;}
+.FormContacto .Formulario p input.TXT { height:47px; font-size:0.889em; line-height:1.250em; color:#666; width:100%; margin-left:1px;}
+.FormContacto .Formulario p textarea.TXT {font-size:0.889em; color:#666; line-height:1.250em; width:100%; height:100px; margin-bottom:0.5em; margin-left:1px}
+.FormContacto .Formulario .Lopd { clear:both;}
+.FormContacto .Formulario .Lopd p { font-family: 'Source Sans Pro', sans-serif;font-size: 1.2em;line-height: 1.5em; margin-bottom: 1em;}
+.FormContacto .Formulario p.Legal { padding-left:10px; margin-top:3em; float:left;}
+.FormContacto .Formulario p.Legal label { font-family: 'Source Sans Pro', sans-serif; display:inline; font-size:0.889em; color:#666; font-weight:300; padding-left:5px; letter-spacing:0;}
+.FormContacto .Formulario p.Legal label a { color:#bf1e2e;}
+.FormContacto .Formulario p.Legal label a:hover { text-decoration:underline;}
+.FormContacto .Formulario p.Legal input { float:left; margin-top:7px; margin-right:0;}
+.FormContacto .Formulario p.Submit { text-align:center; float:right;margin-top:2em;}
+.FormContacto .Formulario p.Submit input { line-height:1em; color:#FFF; width:100%; padding:20px 0 18px 0; width:100%; font-family: 'Oswald', sans-serif; background-color:#bf1e2e;}
+
+.InfoContacto.Tipo2 { float:left;}
+
+.FormTasacion .Lopd { clear:both;}
+.FormTasacion .Lopd p { font-family: 'Source Sans Pro', sans-serif;font-size: 1.2em;line-height: 1.5em; margin-bottom: 1em;}
+
+
+
+
+
+/* ESTILOS POPUP //////////////////////////////////////////////////////////////////////////////////////////////// */
+#POPUP.Grid { width:100%; margin:0 auto; padding:0 0; height:100%; overflow:hidden;}
+
+/* Popup Formulario de Reserva */
+#POPUP .InfoReserva { float:left; height:100%; overflow:hidden;}
+#POPUP .InfoReserva .Banner {height:100%; overflow:hidden; text-align:center}
+#POPUP .InfoReserva img { display:block; max-width:95%; margin:0 auto;}
+#POPUP .InfoReserva .Texto { padding:0 3em 0 3em;}
+#POPUP .InfoReserva h1 { font-size:1.9em; color:#bf1e2e; letter-spacing:0.1em; font-weight:700; line-height:1.5em; margin-bottom:0.5em;}
+#POPUP .InfoReserva h2 {font-size:1.9em; color:#000; letter-spacing:0.1em; font-weight:400; line-height:1.5em; margin:0 0 0 0;}
+#POPUP .FormInfo { float:left; height:auto; overflow:hidden; padding-top:20px;padding-bottom:25px;}
+#POPUP .FormInfo h3 { font-size: 1.8em; line-height:1.250em;}
+#POPUP .FormInfo p { line-height:1.750em; margin-bottom:20px;}
+#POPUP .FormInfo p input.TXT { line-height:1.250em; height:40px;}
+#POPUP .FormInfo p textarea.TXT { line-height:1.750em; height:100px;}
+#POPUP .FormInfo p.Submit { margin:15px 0 0 0;}
+#POPUP .FormInfo .Lopd p { font-family: 'Source Sans Pro', sans-serif !important;font-size: 1.2em;line-height: 1.250em; margin-bottom: 1em;}
+
+/* Popup avisos legales */
+#POPUP .TextoLegal {font-family: 'Source Sans Pro', sans-serif; padding:2em}
+#POPUP .TextoLegal h1 {font-size:2.4em; line-height:1.250em; color:#bf1e2e; font-weight:400;margin-bottom:0.6em}
+#POPUP .TextoLegal h2 {font-size:1.6em;line-height:1.250em; color:#333; font-weight:700; margin-bottom:0.5em}
+#POPUP .TextoLegal p {font-size:1.4em;line-height:1.429em; color:#666; margin-bottom:0.5em}
+#POPUP .TextoLegal ul {margin-bottom:1em; padding-left:2em;}
+#POPUP .TextoLegal ul li { font-size:1.4em;line-height:1.429em; color:#666; margin-bottom:0.2em; background:url(../img/bullets/red-bullet.png) 0 .7em no-repeat; padding-left:1em;}
+
+/* Popup Formulario de Reserva */
+#POPUP .InfoGarantia { height:100%; overflow:hidden;}
+#POPUP .InfoGarantia .Texto { padding:0 1em 0 1em;}
+#POPUP .InfoGarantia h1 { font-size:3em; letter-spacing:0.1em; font-weight:700; line-height:1em; margin-bottom:0.3em;}
+#POPUP .InfoGarantia hgroup { background-position: -20px 0; background-repeat: no-repeat; padding:20px 0 0 70px; background-size:90px 90px; margin-bottom:1em;}
+#POPUP .InfoGarantia.Premium hgroup { background-image:url(../img/paginas/garantias/garantia-premium.jpg);}
+#POPUP .InfoGarantia.Premium h1 {color:#cc9900;}
+#POPUP .InfoGarantia.Basica hgroup { background-image:url(../img/paginas/garantias/garantia-basica.jpg);}
+#POPUP .InfoGarantia.Basica h1 {color:#bf1e2e;}
+#POPUP .InfoGarantia h2 {font-size:1.8em; color:#000; letter-spacing:0.1em; font-weight:400; line-height:1.5em; margin:0 0 0 0;}
+#POPUP .InfoGarantia h3 {font-size:1.6em; color:#000;font-family: 'Source Sans Pro', sans-serif; font-weight:700; background:url(../img/bullets/red-bullet.png) 0 9px no-repeat; padding:0 0 0 10px;}
+#POPUP .InfoGarantia p {font-size:1.6em; color:#000;font-family: 'Source Sans Pro', sans-serif; padding-left:10px; margin-bottom:10px;}
+
+
+
+
+
+
+/* ICONOS ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+i { background-repeat:no-repeat; background-position: center center; display:inline-block;}
+.ico-tel { background:url(../img/iconos/ico-tel.png); width:25px; height:24px; background-size: contain}
+ 
+/* CLASES GENERICAS //////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Alineacion -------------------------------------------------- */
+.AlignRight { text-align:right;}
+.AlignCenter {text-align:center;}
+
+/* Flotacion -------------------------------------------------- */
+.FloatLeft { float:left;}
+.FloatRight { float:right;}
+.Clear { clear:both;}
+.Clearfix { height:100%; overflow:hidden;}
+
+/* Estilo Tipograf�a -------------------------------------------------- */
+.Underline { text-decoration:underline;}
+.Subrayado { text-decoration:underline;}
+.Bold { font-weight:bold;}
+
+@media screen and (min-width: 767px){
+    #wh-widget-send-button { display: none;}
+}
+
+@media screen and (min-width:1025px){
+    .grid-home{
+        position:relative;
+        /* margin-top:-13%; */
+        margin-top:-8%;
+    }
+}
